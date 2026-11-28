@@ -1,8 +1,8 @@
 {
   "title": "MindPalaceVR - Σκηνές, σενάρια και τάξη",
-  "description": "Κατάλογος των 11 ενεργών σκηνών MindPalaceVR με πλήρεις ροές των καταγεγραμμένων δραστηριοτήτων, προτάσεις προσαρμογής στην τάξη, πιλοτικό σενάριο 40–45 λεπτών, φύλλο εργασίας και ψηφοφορία.",
+  "description": "Κατάλογος των 11 ενεργών σκηνών MindPalaceVR με πλήρεις ροές δραστηριοτήτων, προτάσεις προσαρμογής στην τάξη και πιλοτικό σενάριο 40–45 λεπτών. Περιλαμβάνει φύλλο ψηφοφορίας για τον Καλό Σαμαρείτη και ξεχωριστή ενότητα με φύλλα για τις δύο παραβολές που ετοιμάζονται στη Unity.",
   "bookId": "MindPalaceVR",
-  "revision": 2,
+  "revision": 3,
   "sourceDigest": "ccf83622c99eac63e1ccc83efe1f8eb2f803c238697b68834eca80c98a0b930c",
   "coverImage": "",
   "coverCaption": "",
@@ -1493,6 +1493,12 @@
           "hotspots": []
         },
         {
+          "text": "• Για την ερμηνευτική ψηφοφορία του Καλού Σαμαρείτη, χρησιμοποίησε το ειδικό φύλλο εργασίας στην ενότητα «Υποστήριξη στην τάξη». Οι επιλογές λειτουργούν ως αφορμές για αιτιολόγηση και συζήτηση.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
           "text": "Ερώτημα τάξης για ψηφοφορία",
           "kind": "heading",
           "paragraphBoundary": true,
@@ -1953,6 +1959,841 @@
         },
         {
           "source": "Το δελτίο είναι προτεινόμενο εργαλείο του βιβλίου. Οι προτάσεις παρέμβασης σημειώνονται ως σχέδια τάξης και δεν αλλάζουν τις υλοποιημένες λειτουργίες της Unity."
+        }
+      ],
+      "mediaRefs": []
+    },
+    {
+      "id": "worksheet-good-samaritan",
+      "number": 17,
+      "type": "content",
+      "title": "Ο ΚΑΛΟΣ ΣΑΜΑΡΕΙΤΗΣ – ΑΝΑΚΑΛΥΠΤΟΝΤΑΣ ΤΟ ΒΑΘΥΤΕΡΟ ΝΟΗΜΑ",
+      "displayTitle": "Ο ΚΑΛΟΣ ΣΑΜΑΡΕΙΤΗΣ – ΑΝΑΚΑΛΥΠΤΟΝΤΑΣ ΤΟ ΒΑΘΥΤΕΡΟ ΝΟΗΜΑ",
+      "sourceBook": "MindPalaceVR",
+      "sourceTitle": "Μάθημα 2",
+      "sourcePage": 5,
+      "lessonId": "classroom-support",
+      "lessonTitle": "Υποστήριξη στην τάξη - πρώτη δοκιμή",
+      "sourceUrl": "",
+      "content": [
+        {
+          "text": "Όνομα: ....................................................",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Παρακολουθούμε τη θεατρική παράσταση. Σε κάθε σκηνή επιλέγουμε την ερμηνεία που θεωρούμε καταλληλότερη και συμμετέχουμε στην ψηφοφορία της τάξης.",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "1. Ο άνθρωπος που έπεσε στους ληστές",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Ποιον μπορεί να συμβολίζει ο τραυματισμένος ταξιδιώτης;",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "① Τον άνθρωπο που υποφέρει από τη φτώχεια.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "② Την ανθρωπότητα που έχει πληγωθεί από την αμαρτία.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "③ Τον άνθρωπο που απομακρύνθηκε από την πατρίδα του.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "2. Οι ληστές",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Ποιες δυνάμεις συμβολίζουν εκείνους που τραυμάτισαν τον άνθρωπο;",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "① Τον διάβολο, τα πάθη και τις δυνάμεις του κακού.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "② Τις φυσικές καταστροφές και τις ασθένειες.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "③ Τις κοινωνικές και οικονομικές δυσκολίες.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "3. Ο Σαμαρείτης – ο ξένος",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Ο Σαμαρείτης δεν ανήκει στον λαό του τραυματισμένου. Πώς μπορεί αυτό να συνδεθεί με τον Χριστό;",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "① Ο Χριστός ήρθε για να διδάξει έναν διαφορετικό πολιτισμό.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "② Ο Χριστός ήρθε μόνο για τους ξένους και τους περιθωριοποιημένους.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "③ Ο Χριστός κατέβηκε από τον ουρανό και έγινε άνθρωπος για τη σωτηρία μας.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "4. Το λάδι και το κρασί",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Ο Σαμαρείτης χρησιμοποιεί δύο θεραπευτικά υλικά. Τι μπορούν να συμβολίζουν στη ζωή της Εκκλησίας;",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "① Τις υλικές προσφορές των πιστών.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "② Τα μυστήρια, μέσα από τα οποία ο άνθρωπος δέχεται τη θεραπευτική χάρη του Θεού.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "③ Τις ανθρώπινες γνώσεις και την εμπειρία.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "5. Το πανδοχείο",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Γιατί ο Σαμαρείτης μεταφέρει τον τραυματισμένο στο πανδοχείο;",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "① Συμβολίζει την Εκκλησία ως χώρο υποδοχής και πνευματικής θεραπείας.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "② Συμβολίζει την επίγεια ευημερία και ασφάλεια.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "③ Συμβολίζει έναν τόπο απομόνωσης από τους άλλους ανθρώπους.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "6. Τα δύο δηνάρια",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Ποια δύο πνευματικά αγαθά παραδίδει ο Χριστός στην Εκκλησία για τη θεραπεία του ανθρώπου;",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "① Την πίστη και την ελπίδα.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "② Την προσευχή και τη νηστεία.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "③ Την Παλαιά και την Καινή Διαθήκη.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "7. Η υπόσχεση της επιστροφής",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Ο Σαμαρείτης υπόσχεται ότι θα επιστρέψει. Με ποιο γεγονός μπορεί να συνδεθεί η υπόσχεσή του;",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "① Με την Ανάσταση του Χριστού.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "② Με τη Δευτέρα Παρουσία του Χριστού.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "③ Με τη Γέννηση του Χριστού.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Συνθέτουμε την ερμηνεία",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Ο άνθρωπος τραυματίζεται από την .................... . Ο .................... έρχεται για να τον θεραπεύσει και τον οδηγεί στην .................... . Εκεί συνεχίζεται η θεραπεία του μέσα από τα .................... και τον λόγο του Θεού, που περιέχεται στην .................... και την .................... Διαθήκη.",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Ερώτημα συζήτησης",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "quote": "Γιατί, σύμφωνα με αυτή την ερμηνεία, η Εκκλησία μοιάζει περισσότερο με θεραπευτήριο παρά με δικαστήριο;"
+        }
+      ],
+      "mediaRefs": []
+    },
+    {
+      "id": "future-parable-overview",
+      "number": 18,
+      "type": "content",
+      "title": "Σημείωση για την υλοποίηση",
+      "displayTitle": "Σημείωση για την υλοποίηση",
+      "sourceBook": "MindPalaceVR",
+      "sourceTitle": "Παραβολές υπό ανάπτυξη στη Unity",
+      "sourcePage": 1,
+      "lessonId": "future-parable-scenarios",
+      "lessonTitle": "Παραβολές υπό ανάπτυξη στη Unity",
+      "sourceUrl": "",
+      "content": [
+        {
+          "text": "Κατάσταση σεναρίων",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Ο Πλούσιος και ο Λάζαρος και ο Άσωτος Υιός ετοιμάζονται τώρα ως θεατρικά σενάρια στη Unity. Τα δύο φύλλα που ακολουθούν οργανώνουν την ερμηνευτική ψηφοφορία της τάξης. Οι αντίστοιχες δραστηριότητες θα προστεθούν στον κατάλογο των ενεργών σεναρίων όταν ολοκληρωθεί η υλοποίησή τους.",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        }
+      ],
+      "mediaRefs": []
+    },
+    {
+      "id": "worksheet-rich-man-lazarus",
+      "number": 19,
+      "type": "content",
+      "title": "Ο ΠΛΟΥΣΙΟΣ ΚΑΙ Ο ΛΑΖΑΡΟΣ – ΑΝΑΚΑΛΥΠΤΟΝΤΑΣ ΤΟ ΒΑΘΥΤΕΡΟ ΝΟΗΜΑ",
+      "displayTitle": "Ο ΠΛΟΥΣΙΟΣ ΚΑΙ Ο ΛΑΖΑΡΟΣ – ΑΝΑΚΑΛΥΠΤΟΝΤΑΣ ΤΟ ΒΑΘΥΤΕΡΟ ΝΟΗΜΑ",
+      "sourceBook": "MindPalaceVR",
+      "sourceTitle": "Παραβολές υπό ανάπτυξη στη Unity",
+      "sourcePage": 2,
+      "lessonId": "future-parable-scenarios",
+      "lessonTitle": "Παραβολές υπό ανάπτυξη στη Unity",
+      "sourceUrl": "",
+      "content": [
+        {
+          "source": "Μελλοντική προσθήκη στη Unity: Το σενάριο της παραβολής αυτής βρίσκεται υπό ανάπτυξη. Το παρόν φύλλο προετοιμάζει την ερμηνευτική ψηφοφορία και δεν περιγράφει ακόμη ενεργή δραστηριότητα της Unity."
+        },
+        {
+          "text": "Όνομα: ....................................................",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Παρακολουθούμε τη θεατρική παράσταση. Σε κάθε σκηνή επιλέγουμε την ερμηνεία που θεωρούμε καταλληλότερη και συμμετέχουμε στην ψηφοφορία της τάξης.",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "1. Τα πολυτελή ενδύματα και το συμπόσιο",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Πού βρίσκεται, σύμφωνα με τον Ιωάννη Χρυσόστομο, το σφάλμα του πλουσίου;",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "① Στην κατοχή υλικών αγαθών.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "② Στην απόλαυση των αγαθών του χωρίς ενδιαφέρον για τον συνάνθρωπο.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "③ Στην επιθυμία του να αποκτήσει κοινωνική αναγνώριση.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "2. Ο Λάζαρος και τα ψίχουλα",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Τι αναδεικνύει η στάση του Λαζάρου μέσα στις δυσκολίες της ζωής του;",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "① Την υπομονή και την καρτερία στις δοκιμασίες.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "② Την ανωτερότητα κάθε φτωχού έναντι κάθε πλουσίου.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "③ Την ανάγκη απομάκρυνσης από την κοινωνία.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "3. Η πύλη του πλουσίου",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Τι φανερώνει το γεγονός ότι ο Λάζαρος βρίσκεται ακριβώς έξω από την κατοικία του πλουσίου;",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "① Ότι οι δύο άνθρωποι ανήκουν σε διαφορετικές κοινωνικές ομάδες.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "② Ότι ο πλούσιος αγνοεί την ύπαρξη της φτώχειας.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "③ Ότι ο πλούσιος έχει καθημερινά τη δυνατότητα να δείξει έλεος, αλλά δεν την αξιοποιεί.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "4. Ο κόλπος του Αβραάμ",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Γιατί έχει ιδιαίτερη σημασία η υποδοχή του Λαζάρου από τον Αβραάμ;",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "① Επειδή ο Αβραάμ ήταν επίσης φτωχός.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "② Επειδή ο Αβραάμ, αν και πλούσιος, διακρινόταν για τη φιλοξενία και την αγάπη του προς τους ξένους.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "③ Επειδή ο Αβραάμ είχε απομακρυνθεί από τους ανθρώπους.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "5. Η σταγόνα του νερού",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Τι αναδεικνύει το αίτημα του πλουσίου για μια σταγόνα νερού;",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "① Ότι τώρα ζητά το έλεος που ο ίδιος δεν έδειξε στον Λάζαρο.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "② Ότι τα υλικά αγαθά διατηρούν την αξία τους μετά τον θάνατο.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "③ Ότι η σωματική δίψα αποτελεί το μοναδικό του πρόβλημα.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "6. Το μεγάλο χάσμα",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Ποιο βαθύτερο νόημα έχει το αγεφύρωτο χάσμα μεταξύ των δύο προσώπων;",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "① Τις οικονομικές διαφορές μεταξύ των ανθρώπων.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "② Τη γεωγραφική απόσταση μεταξύ δύο τόπων.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "③ Τις συνέπειες των επιλογών του ανθρώπου και τη σημασία της μετάνοιας στην παρούσα ζωή.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "7. Ο Μωυσής και οι Προφήτες",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Γιατί ο Αβραάμ παραπέμπει τους αδελφούς του πλουσίου στον Μωυσή και τους Προφήτες;",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "① Επειδή ο λόγος του Θεού προσφέρει ήδη την αναγκαία καθοδήγηση για τη μετάνοια.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "② Επειδή μόνο οι προφήτες μπορούν να πραγματοποιούν θαύματα.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "③ Επειδή ο άνθρωπος χρειάζεται ένα υπερφυσικό γεγονός για να αλλάξει τη ζωή του.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Συνθέτουμε την ερμηνεία",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Ο πλούσιος κατακρίνεται όχι απλώς για τον .................... του, αλλά για την .................... του απέναντι στον συνάνθρωπο. Αντίθετα, ο Λάζαρος διακρίνεται για την .................... του στις δοκιμασίες. Ο Αβραάμ αποτελεί παράδειγμα .................... και αγάπης. Μετά τον θάνατο ο πλούσιος ζητά το .................... που ο ίδιος δεν έδειξε. Το μεγάλο χάσμα αναδεικνύει τη σημασία της .................... στην παρούσα ζωή. Ο άνθρωπος έχει ως οδηγό τον .................... του Θεού.",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Τράπεζα λέξεων",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "μετάνοια – έλεος – πλούτο – λόγο – φιλοξενίας – αδιαφορία – υπομονή",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Ερώτημα συζήτησης",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "quote": "Γιατί ο Λάζαρος, αν και βρισκόταν τόσο κοντά στον πλούσιο κατά την επίγεια ζωή, ήταν στην πραγματικότητα τόσο μακριά του;"
+        }
+      ],
+      "mediaRefs": []
+    },
+    {
+      "id": "worksheet-prodigal-son",
+      "number": 20,
+      "type": "content",
+      "title": "Ο ΑΣΩΤΟΣ ΥΙΟΣ – ΑΝΑΚΑΛΥΠΤΟΝΤΑΣ ΤΟ ΒΑΘΥΤΕΡΟ ΝΟΗΜΑ",
+      "displayTitle": "Ο ΑΣΩΤΟΣ ΥΙΟΣ – ΑΝΑΚΑΛΥΠΤΟΝΤΑΣ ΤΟ ΒΑΘΥΤΕΡΟ ΝΟΗΜΑ",
+      "sourceBook": "MindPalaceVR",
+      "sourceTitle": "Παραβολές υπό ανάπτυξη στη Unity",
+      "sourcePage": 3,
+      "lessonId": "future-parable-scenarios",
+      "lessonTitle": "Παραβολές υπό ανάπτυξη στη Unity",
+      "sourceUrl": "",
+      "content": [
+        {
+          "source": "Μελλοντική προσθήκη στη Unity: Το σενάριο της παραβολής αυτής βρίσκεται υπό ανάπτυξη. Το παρόν φύλλο προετοιμάζει την ερμηνευτική ψηφοφορία και δεν περιγράφει ακόμη ενεργή δραστηριότητα της Unity."
+        },
+        {
+          "text": "Όνομα: ....................................................",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Παρακολουθούμε τη θεατρική παράσταση. Σε κάθε σκηνή επιλέγουμε την ερμηνεία που θεωρούμε καταλληλότερη και συμμετέχουμε στην ψηφοφορία της τάξης.",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "1. Η αναχώρηση από το πατρικό σπίτι",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Τι συμβολίζει η απομάκρυνση του νεότερου υιού από τον πατέρα του;",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "① Την αναζήτηση καλύτερων συνθηκών ζωής.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "② Την απομάκρυνση του ανθρώπου από τον Θεό.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "③ Την επιθυμία του ανθρώπου να αποκτήσει γνώσεις και εμπειρίες.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "2. Η επιστροφή και η αγκαλιά του πατέρα",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Τι φανερώνει η υποδοχή του ασώτου από τον πατέρα του;",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "① Τη φιλανθρωπία του Θεού, ο οποίος δέχεται τον άνθρωπο που μετανοεί.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "② Την επιβράβευση του ανθρώπου για τις επιτυχίες του.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "③ Την αποκατάσταση του ανθρώπου ύστερα από την τιμωρία του.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "3. Η στολή η πρώτη",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Με ποιο μυστήριο της Εκκλησίας συνδέεται η ένδυση του ασώτου με την πρώτη στολή;",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "① Με το μυστήριο του Γάμου.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "② Με το μυστήριο της Ιερωσύνης.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "③ Με το Βάπτισμα, κατά το οποίο ο άνθρωπος ενδύεται τον Χριστό.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "4. Το δαχτυλίδι",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Τι μπορεί να συμβολίζει το δαχτυλίδι που προσφέρει ο πατέρας στον υιό του;",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "① Την απόκτηση υλικού πλούτου.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "② Τη σφραγίδα του Αγίου Πνεύματος και την αποκατάσταση της υιοθεσίας.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "③ Την εξουσία του ανθρώπου απέναντι στους άλλους.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "5. Τα υποδήματα",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Τι συμβολίζουν τα υποδήματα που φορά ο άσωτος μετά την επιστροφή του;",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "① Τη νέα πορεία του ανθρώπου στον δρόμο του Θεού.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "② Την προετοιμασία για μια νέα αναχώρηση.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "③ Την απαλλαγή από κάθε δυσκολία της ζωής.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "6. Ο μόσχος ο σιτευτός",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Με ποιο πρόσωπο συνδέεται η θυσία του μόσχου στην πατερική ερμηνεία;",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "① Με τον Αβραάμ και την πίστη του.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "② Με τον Μωυσή και την παράδοση του Νόμου.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "③ Με τον Χριστό, ο οποίος θυσιάζεται για τη σωτηρία του ανθρώπου.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "7. Το δείπνο της επιστροφής",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Ποιο μυστήριο της Εκκλησίας συμβολίζει το εορταστικό δείπνο;",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "① Τη Θεία Ευχαριστία, μέσα από την οποία ο άνθρωπος κοινωνεί με τον Χριστό.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "② Το Βάπτισμα, μέσα από το οποίο ο άνθρωπος εισέρχεται στην Εκκλησία.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "③ Το Ευχέλαιο, μέσα από το οποίο ο άνθρωπος δέχεται θεραπευτική χάρη.",
+          "kind": "list_item",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Συνθέτουμε την ερμηνεία",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Ο άσωτος υιός συμβολίζει τον άνθρωπο που απομακρύνεται από τον .................... . Μέσα από τη .................... επιστρέφει και δέχεται την αγάπη και τη συγχώρησή Του. Η πρώτη στολή συμβολίζει το .................... και το δαχτυλίδι τη σφραγίδα του .................... . Τα υποδήματα φανερώνουν τη νέα .................... του ανθρώπου. Ο μόσχος ο σιτευτός συμβολίζει τη θυσία του .................... , ενώ το εορταστικό δείπνο παραπέμπει στη Θεία ....................",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Τράπεζα λέξεων",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Χριστού – πορεία – Ευχαριστία – Θεό – Αγίου Πνεύματος – Βάπτισμα – μετάνοια",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Ερώτημα συζήτησης",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "quote": "Γιατί ο πατέρας δεν αρκείται στη συγχώρηση του υιού του, αλλά τον προσκαλεί και στο τραπέζι του;"
         }
       ],
       "mediaRefs": []
