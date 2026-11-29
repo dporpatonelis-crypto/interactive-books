@@ -5,6 +5,17 @@
   const printMode = new URLSearchParams(location.search).get('view') === 'print';
   const leaves = [], chapterStarts = [], paragraphHotspots = new WeakMap();
   let data, current = 0, turning = false, swipeStart = null, resizeTimer;
+  let fontsReadyPromise;
+  function waitForFonts() {
+    if (!fontsReadyPromise) {
+      const fallback = new Promise(resolve => setTimeout(resolve, 5000));
+      const loaded = Promise.all([document.fonts.load('32px Didot'), document.fonts.load('14px Serif')])
+        .then(() => document.fonts.ready)
+        .catch(() => undefined);
+      fontsReadyPromise = Promise.race([loaded, fallback]);
+    }
+    return fontsReadyPromise;
+  }
   const mediaDialog = $('media-dialog');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const node = (tag, className, text) => {
@@ -239,8 +250,4 @@
     delete state.contextHeading;
   }
   function sourceLabel(page) {return `${page.sourceTitle||data.title} · ενότητα ${page.sourcePage??page.number}`;}
-  function createLeaf(page=null) {
-    const leaf=node('article','leaf');leaf.style.display='block';leaf.style.visibility='hidden';
-    if(page){leaf.dataset.sourceKey=(page.sourceBook||'')+'-'+(page.id||page.sourcePage||page.number);leaf.dataset.sectionId=page.id||'';if(page.layout)leaf.dataset.layout=page.layout;}
-    const body=node('div','leaf-body');leaf.append(body);
-    const footer=node('div','folio');footer.append(node('span','',p
+  func
