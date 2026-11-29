@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-11-28",
+  "snapshot_date": "2026-11-29",
   "project": "MindPalaceVR",
   "inventory_source": "ProjectSettings/EditorBuildSettings.asset",
   "build_settings_sha256": "b5c52d98a17f83bbf24c603482b1cb5dcc629dcc156a7b4ffcede9acb2e5cc0a",
@@ -81,43 +81,168 @@
       "scene_name": "Room_chronology",
       "project_path": "Assets/Scenes/Room_chronology.unity",
       "role": "Παρατηρητήριο του Χρόνου",
-      "sha256": "1acdc27067224b1467003fa5369fdcea2eacf2fafeee4a27cd491f5b61280334",
-      "bytes": 1844895
+      "sha256": "15144c1c5c380fa15fe07dfb34ad5dbc0ed4fabf23f98b634a8dc4bce6c6ae70",
+      "bytes": 1880790
     },
     {
       "build_index": 10,
       "scene_name": "Room_ParableTheater",
       "project_path": "Assets/Scenes/Room_ParableTheater.unity",
       "role": "Θέατρο Παραβολών",
-      "sha256": "865e562f6520bd6e9981ba1c9f9c9f3294fd6087a89892d040e7e16ab1725630",
-      "bytes": 222657
+      "sha256": "8418b374b7084189d1a66a8242f443ec033a161f97f1b44360419f2bd9af0bb6",
+      "bytes": 233733
     }
   ],
   "supporting_sources": [
     {
-      "project_path": "Assets/Resources/Scenarios/manifest.json",
-      "sha256": "18da6a66ba2ff0503cb3f9d2879aeeb280bbc51c04683886240f67dc4cd08127",
-      "bytes": 2243
+      "project_path": "Assets/ByzantiumInterpretations/README_GR.md",
+      "sha256": "e86e11ff802f7d599ca6d4ee61d6e187daef8188dfa99927efd4d0541c796b97",
+      "bytes": 10672
     },
     {
-      "project_path": "Assets/Resources/Scenarios/generic_socratic/case.json",
-      "sha256": "5fbeafaee4bde9c575488c2b231024be124046acecec3da2dcf8688cd164daf0",
-      "bytes": 13375
+      "project_path": "Assets/ChronologyHall/HistoricalMechanism/README_GR.md",
+      "sha256": "fd05e648de9f7ed6d534542f5001a488161b5d0dec9cd37b6c3cdf5ea84940e6",
+      "bytes": 9029
     },
     {
-      "project_path": "Assets/Resources/Scenarios/generic_socratic/static_dialogues.json",
-      "sha256": "2b8a021e52e5f71858af7bf3824c632c8539db5fb22434b6f57467b4019b00aa",
-      "bytes": 8678
+      "project_path": "Assets/ChronologyHall/Journey/CouncilsRelief/README_GR.md",
+      "sha256": "6c82cca3928337a76db1c07a652fca027ec9066872404af9ab7d4db63c7236d2",
+      "bytes": 4733
     },
     {
-      "project_path": "Assets/QuizSystem/Scenarios/AgoraPaulLogosQuiz.json",
-      "sha256": "68ee3d839f5d5bf709d7dfa6dcae6b930c8b099a9dc2cf3168e5f78b363cf8a8",
-      "bytes": 40342
+      "project_path": "Assets/ChronologyHall/Journey/Editor/ChronologyJourneyInstaller.cs",
+      "sha256": "7724d778031dd83e31d1693a013a6966e35ae1dd896c98a29d60a006aa18cf97",
+      "bytes": 21883
     },
     {
-      "project_path": "Assets/CollectionQuest/README_GR.md",
-      "sha256": "eb2504b6510cb9c3c5dae849509bb5eb0e2262bec692e8aa37db4abd2f677061",
-      "bytes": 11108
+      "project_path": "Assets/ChronologyHall/Journey/PatristicJourney/README_GR.md",
+      "sha256": "d4fdc48d596a754a8bc644ff1eb3276a33a24857b586e4245d1623b3dff72d65",
+      "bytes": 12438
+    },
+    {
+      "project_path": "Assets/ChronologyHall/Journey/PaulApostolicJourney/README_GR.md",
+      "sha256": "4559ef2d99e5ee43ea59c7928be73a746cb0287beeaad5e45528d90b8179a091",
+      "bytes": 8505
+    },
+    {
+      "project_path": "Assets/ChronologyHall/Journey/README_GR.md",
+      "sha256": "f03403ea6551a694378e6a9dc6812b64519dc2c54a66c8ab68fd51d1a386b56e",
+      "bytes": 9672
+    },
+    {
+      "project_path": "Assets/ChronologyHall/Journey/TheiaOikonomia/README_GR.md",
+      "sha256": "c2578a72b8593681eb377c84969c90a98dc79c73495acb0093abd5b1ed1d93c9",
+      "bytes": 7658
+    },
+    {
+      "project_path": "Assets/ChronologyHall/Prefabs/Chronology_Hall.prefab",
+      "sha256": "89b01aaca7d6fed78196196038fdb07ee405fcc092cabda4f88dd212bba29d1e",
+      "bytes": 325677
+    },
+    {
+      "project_path": "Assets/ChronologyHall/README_GR.md",
+      "sha256": "38cc7f84111ea7e5d86dbfc7454a8098d2fd7649a3a85370c7e4d504f38f2872",
+      "bytes": 12227
+    },
+    {
+      "project_path": "Assets/ChronologyHall/Theater/GoodSamaritan/README_GR.md",
+      "sha256": "905c545fc4757daabbdba1dd856f5bcdd2c700cd7785c34a343d58aea518d35b",
+      "bytes": 5129
+    },
+    {
+      "project_path": "Assets/ChronologyHall/Theater/GoodSamaritan/Runtime/ParableTheaterRoom.cs",
+      "sha256": "e44b2ecb81acd7f6cad2f384f518df0d702003c72bb9fa0483f2cef6b59c8262",
+      "bytes": 9880
+    },
+    {
+      "project_path": "Assets/ChronologyHall/Theater/ManBornBlind/Data/theater-content.json",
+      "sha256": "d2982ef8b1e58842dec1e6952478feb63edcc447e3481462f7132604354f29c2",
+      "bytes": 1696
+    },
+    {
+      "project_path": "Assets/ChronologyHall/Theater/ManBornBlind/Runtime/ManBornBlindTheater.cs",
+      "sha256": "1dfac21cfde526292ec271ec4b6cffc87a9a8e8ea50ea29c25bb10e35a9866e8",
+      "bytes": 19759
+    },
+    {
+      "project_path": "Assets/ChronologyHall/Theater/ManBornBlind/Runtime/ManBornBlindTheaterDefinition.cs",
+      "sha256": "42a97803f34c345c7ff37054f1cf72138c147d438cdc24887929adcd45282127",
+      "bytes": 1628
+    },
+    {
+      "project_path": "Assets/ChronologyHall/Theater/ManBornBlind/Validation/editor-play-audit.json",
+      "sha256": "2a9ac093fe5edcd1e421778129a1d6ee81c883b067c25e291efd56f5cc3d7b36",
+      "bytes": 3138
+    },
+    {
+      "project_path": "Assets/ChronologyHall/Theater/PaulTeachings/README_GR.md",
+      "sha256": "8faaedfd241ede0eeb31c39c2bdb3e8271f70ae0bdb803b3313b31af4c75b987",
+      "bytes": 10658
+    },
+    {
+      "project_path": "Assets/ChronologyHall/Theater/ProdigalSon/Data/theater-content.json",
+      "sha256": "319d1cfc4b24e484118038bcecd8aed572fa36e83dc6f8c399f1a6ec149ce51a",
+      "bytes": 1582
+    },
+    {
+      "project_path": "Assets/ChronologyHall/Theater/ProdigalSon/Runtime/ProdigalSonTheater.cs",
+      "sha256": "b724c1c9f364ef10150b873176346f7f9e3813de640c6f7855f21f014c580047",
+      "bytes": 22185
+    },
+    {
+      "project_path": "Assets/ChronologyHall/Theater/ProdigalSon/Runtime/ProdigalSonTheaterDefinition.cs",
+      "sha256": "3e758fae3826cc9779a9b4b7fca52c64501facf9332537284f5cfa5601bf9e42",
+      "bytes": 1582
+    },
+    {
+      "project_path": "Assets/ChronologyHall/Theater/ProdigalSon/Validation/editor-play-audit.json",
+      "sha256": "8bfb392465117a615cda3c9c3a87ff47348cc1c1e4c3ff9eed1f640ee4b9543a",
+      "bytes": 6318
+    },
+    {
+      "project_path": "Assets/ChronologyHall/Theater/RichManLazarus/Data/theater-content.json",
+      "sha256": "a241cca465c325e4336da3eae804807db5e0806b8052b162687839b861c6c283",
+      "bytes": 2120
+    },
+    {
+      "project_path": "Assets/ChronologyHall/Theater/RichManLazarus/Runtime/LazarusTheater.cs",
+      "sha256": "6eacdffcbd33b2ec38fd7727b02b747e9aeb4407c1fb36cad3e81a01d0256407",
+      "bytes": 15239
+    },
+    {
+      "project_path": "Assets/ChronologyHall/Theater/RichManLazarus/Runtime/LazarusTheaterDefinition.cs",
+      "sha256": "e3f2fb077e20c118eb60ce8570fdadeb357a700709569173690f0e91e51e1599",
+      "bytes": 1298
+    },
+    {
+      "project_path": "Assets/ChronologyHall/Theater/RichManLazarus/Validation/editor-play-audit.json",
+      "sha256": "06d3ca37b9ae88ad0c00aea94a596c0d219cb26cf937194694f1534f41d13ec9",
+      "bytes": 3254
+    },
+    {
+      "project_path": "Assets/ChronologyHall/Theater/Sower/README_GR.md",
+      "sha256": "dad2710a5803e9da5217617298a54ba6942eb1456fe7e5ae428885456c8b687d",
+      "bytes": 3316
+    },
+    {
+      "project_path": "Assets/ChronologyHall/TimeLibrary/Expansion/README_GR.md",
+      "sha256": "70211b6457482526a103dc1dd95850d706bbf13ab4d995f69d0b7d7a6f2b4166",
+      "bytes": 9361
+    },
+    {
+      "project_path": "Assets/ChronologyHall/TimeLibrary/README_GR.md",
+      "sha256": "d62f8996d4ad9cdf98196eef9521d608f531b84c467981ead804d9f034023175",
+      "bytes": 12355
+    },
+    {
+      "project_path": "Assets/ChronologyHall/TimeLibrary/Runtime/ChronologyExperienceController.cs",
+      "sha256": "a2b4d64bf8cdbf45b721be17399f8168b980eae9c889df182ac548360b928060",
+      "bytes": 7635
+    },
+    {
+      "project_path": "Assets/ChronologyHall/Timeline/README_GR.md",
+      "sha256": "94c694a8b9a3f7acf71571a3672ad54152bd7f6d33157d1d4efc66e66a784080",
+      "bytes": 8359
     },
     {
       "project_path": "Assets/CollectionQuest/FallRestoration/README_GR.md",
@@ -125,9 +250,29 @@
       "bytes": 17680
     },
     {
-      "project_path": "Assets/ByzantiumInterpretations/README_GR.md",
-      "sha256": "e86e11ff802f7d599ca6d4ee61d6e187daef8188dfa99927efd4d0541c796b97",
-      "bytes": 10672
+      "project_path": "Assets/CollectionQuest/Jerusalem/README_GR.md",
+      "sha256": "f355c2e8238047b9fda27868fd6c9e3db77d68bffda59153c3a5affb79c9a8f7",
+      "bytes": 5603
+    },
+    {
+      "project_path": "Assets/CollectionQuest/Pentecost/README.md",
+      "sha256": "d7c5da82998c1e2e1a185f2e3584cebc06d9ba194eeb9acbc2b58e8657c37c52",
+      "bytes": 6905
+    },
+    {
+      "project_path": "Assets/CollectionQuest/README_GR.md",
+      "sha256": "eb2504b6510cb9c3c5dae849509bb5eb0e2262bec692e8aa37db4abd2f677061",
+      "bytes": 11108
+    },
+    {
+      "project_path": "Assets/CovenantTree/README_GR.md",
+      "sha256": "096b8a7c29a49cfb8db363c26097227d12b24d984798fae968a3b46c65f982d8",
+      "bytes": 14235
+    },
+    {
+      "project_path": "Assets/QuizSystem/Scenarios/AgoraPaulLogosQuiz.json",
+      "sha256": "68ee3d839f5d5bf709d7dfa6dcae6b930c8b099a9dc2cf3168e5f78b363cf8a8",
+      "bytes": 40342
     },
     {
       "project_path": "Assets/QuizSystem/Scenarios/byzantium_fall_restoration.json",
@@ -138,16 +283,6 @@
       "project_path": "Assets/QuizSystem/Scenarios/ByzantiumPaulCrossQuiz.json",
       "sha256": "245b679ce2f33451dc95b3102fc255ac8945e4cbb46f6f5edd9a6b960aecf506",
       "bytes": 43183
-    },
-    {
-      "project_path": "Assets/CovenantTree/README_GR.md",
-      "sha256": "096b8a7c29a49cfb8db363c26097227d12b24d984798fae968a3b46c65f982d8",
-      "bytes": 14235
-    },
-    {
-      "project_path": "Assets/CollectionQuest/Jerusalem/README_GR.md",
-      "sha256": "f355c2e8238047b9fda27868fd6c9e3db77d68bffda59153c3a5affb79c9a8f7",
-      "bytes": 5603
     },
     {
       "project_path": "Assets/QuizSystem/Scenarios/JerusalemCollectionQuiz.json",
@@ -165,111 +300,6 @@
       "bytes": 15985
     },
     {
-      "project_path": "Assets/TeacherSupport/ChristianityRevelation/README_GR.md",
-      "sha256": "06bc99339e1b29751a1d009156289575929ba87e4e28ac35944e5e9944acee7e",
-      "bytes": 9050
-    },
-    {
-      "project_path": "Assets/ReligionStudyRooms/WorldReligionTopics/README_GR.md",
-      "sha256": "b83d42f817e0918662e49119fc5ce6d31bd820acf1b8979d17782138ca4f4f79",
-      "bytes": 9282
-    },
-    {
-      "project_path": "Assets/ReligionStudyRooms/Cosmology/README_GR.md",
-      "sha256": "828cedc22879b8f9c8ca4c5734f2c5a77591e64fa81091c192c559f5a09f8cab",
-      "bytes": 15757
-    },
-    {
-      "project_path": "Assets/ChronologyHall/README_GR.md",
-      "sha256": "38cc7f84111ea7e5d86dbfc7454a8098d2fd7649a3a85370c7e4d504f38f2872",
-      "bytes": 12227
-    },
-    {
-      "project_path": "Assets/ChronologyHall/Timeline/README_GR.md",
-      "sha256": "94c694a8b9a3f7acf71571a3672ad54152bd7f6d33157d1d4efc66e66a784080",
-      "bytes": 8359
-    },
-    {
-      "project_path": "Assets/ChronologyHall/Journey/README_GR.md",
-      "sha256": "f03403ea6551a694378e6a9dc6812b64519dc2c54a66c8ab68fd51d1a386b56e",
-      "bytes": 9672
-    },
-    {
-      "project_path": "Assets/ChronologyHall/TimeLibrary/README_GR.md",
-      "sha256": "d62f8996d4ad9cdf98196eef9521d608f531b84c467981ead804d9f034023175",
-      "bytes": 12355
-    },
-    {
-      "project_path": "Assets/ChronologyHall/Theater/GoodSamaritan/README_GR.md",
-      "sha256": "905c545fc4757daabbdba1dd856f5bcdd2c700cd7785c34a343d58aea518d35b",
-      "bytes": 5129
-    },
-    {
-      "project_path": "Assets/ChronologyHall/Theater/Sower/README_GR.md",
-      "sha256": "dad2710a5803e9da5217617298a54ba6942eb1456fe7e5ae428885456c8b687d",
-      "bytes": 3316
-    },
-    {
-      "project_path": "Assets/ChronologyHall/Theater/PaulTeachings/README_GR.md",
-      "sha256": "8faaedfd241ede0eeb31c39c2bdb3e8271f70ae0bdb803b3313b31af4c75b987",
-      "bytes": 10658
-    },
-    {
-      "project_path": "Assets/Scripts/Palace/RoomPortal.cs",
-      "sha256": "1c9d7abe596311d5dde75d32dc1ad32da5f2dd4a5ea13622cc90f67d815d7f24",
-      "bytes": 7227
-    },
-    {
-      "project_path": "Assets/Scripts/GameState/SceneLoader.cs",
-      "sha256": "10b1ebe172d932ffb073339b8073a457d9d6eaf611d477c2fb6907d1c7b565df",
-      "bytes": 4713
-    },
-    {
-      "project_path": "Assets/Resources/demo.json",
-      "sha256": "13a822483742111cd97a91f1a9f6c913cfa80fdef4e173cf671b5e97c3bfe23c",
-      "bytes": 9173
-    },
-    {
-      "project_path": "Assets/ChronologyHall/HistoricalMechanism/README_GR.md",
-      "sha256": "fd05e648de9f7ed6d534542f5001a488161b5d0dec9cd37b6c3cdf5ea84940e6",
-      "bytes": 9029
-    },
-    {
-      "project_path": "Assets/ChronologyHall/TimeLibrary/Expansion/README_GR.md",
-      "sha256": "70211b6457482526a103dc1dd95850d706bbf13ab4d995f69d0b7d7a6f2b4166",
-      "bytes": 9361
-    },
-    {
-      "project_path": "Assets/ChronologyHall/Journey/PatristicJourney/README_GR.md",
-      "sha256": "d4fdc48d596a754a8bc644ff1eb3276a33a24857b586e4245d1623b3dff72d65",
-      "bytes": 12438
-    },
-    {
-      "project_path": "Assets/ChronologyHall/Journey/PaulApostolicJourney/README_GR.md",
-      "sha256": "4559ef2d99e5ee43ea59c7928be73a746cb0287beeaad5e45528d90b8179a091",
-      "bytes": 8505
-    },
-    {
-      "project_path": "Assets/ChronologyHall/Journey/TheiaOikonomia/README_GR.md",
-      "sha256": "c2578a72b8593681eb377c84969c90a98dc79c73495acb0093abd5b1ed1d93c9",
-      "bytes": 7658
-    },
-    {
-      "project_path": "Assets/ChronologyHall/Journey/CouncilsRelief/README_GR.md",
-      "sha256": "6c82cca3928337a76db1c07a652fca027ec9066872404af9ab7d4db63c7236d2",
-      "bytes": 4733
-    },
-    {
-      "project_path": "Assets/CollectionQuest/Pentecost/README.md",
-      "sha256": "d7c5da82998c1e2e1a185f2e3584cebc06d9ba194eeb9acbc2b58e8657c37c52",
-      "bytes": 6905
-    },
-    {
-      "project_path": "Assets/ReligionStudyRooms/CircularManuscripts/README_GR.md",
-      "sha256": "3d9fddc7f982c3eec5ea912bf4d82e1b3d6440a45ff54af4da675cbf20198bd8",
-      "bytes": 16459
-    },
-    {
       "project_path": "Assets/ReligionStudyRooms/CircularManuscripts/CreationConcepts/README_GR.md",
       "sha256": "59af79e592b833b32d00945c53eaf016d93f0de43df101f763ab88da8eb19fb5",
       "bytes": 10179
@@ -280,9 +310,59 @@
       "bytes": 7958
     },
     {
+      "project_path": "Assets/ReligionStudyRooms/CircularManuscripts/README_GR.md",
+      "sha256": "3d9fddc7f982c3eec5ea912bf4d82e1b3d6440a45ff54af4da675cbf20198bd8",
+      "bytes": 16459
+    },
+    {
+      "project_path": "Assets/ReligionStudyRooms/Cosmology/README_GR.md",
+      "sha256": "828cedc22879b8f9c8ca4c5734f2c5a77591e64fa81091c192c559f5a09f8cab",
+      "bytes": 15757
+    },
+    {
       "project_path": "Assets/ReligionStudyRooms/WorldReligionExpansion/README_GR.md",
       "sha256": "caccd37f0d7b392e0b780c25256f5bf6bc2ab0627ee827b55f4bd51e6da6c797",
       "bytes": 10477
+    },
+    {
+      "project_path": "Assets/ReligionStudyRooms/WorldReligionTopics/README_GR.md",
+      "sha256": "b83d42f817e0918662e49119fc5ce6d31bd820acf1b8979d17782138ca4f4f79",
+      "bytes": 9282
+    },
+    {
+      "project_path": "Assets/Resources/demo.json",
+      "sha256": "13a822483742111cd97a91f1a9f6c913cfa80fdef4e173cf671b5e97c3bfe23c",
+      "bytes": 9173
+    },
+    {
+      "project_path": "Assets/Resources/Scenarios/generic_socratic/case.json",
+      "sha256": "5fbeafaee4bde9c575488c2b231024be124046acecec3da2dcf8688cd164daf0",
+      "bytes": 13375
+    },
+    {
+      "project_path": "Assets/Resources/Scenarios/generic_socratic/static_dialogues.json",
+      "sha256": "2b8a021e52e5f71858af7bf3824c632c8539db5fb22434b6f57467b4019b00aa",
+      "bytes": 8678
+    },
+    {
+      "project_path": "Assets/Resources/Scenarios/manifest.json",
+      "sha256": "18da6a66ba2ff0503cb3f9d2879aeeb280bbc51c04683886240f67dc4cd08127",
+      "bytes": 2243
+    },
+    {
+      "project_path": "Assets/Scripts/GameState/SceneLoader.cs",
+      "sha256": "10b1ebe172d932ffb073339b8073a457d9d6eaf611d477c2fb6907d1c7b565df",
+      "bytes": 4713
+    },
+    {
+      "project_path": "Assets/Scripts/Palace/RoomPortal.cs",
+      "sha256": "1c9d7abe596311d5dde75d32dc1ad32da5f2dd4a5ea13622cc90f67d815d7f24",
+      "bytes": 7227
+    },
+    {
+      "project_path": "Assets/TeacherSupport/ChristianityRevelation/README_GR.md",
+      "sha256": "06bc99339e1b29751a1d009156289575929ba87e4e28ac35944e5e9944acee7e",
+      "bytes": 9050
     }
   ],
   "readme": "SHA-256 αποτυπώματα για την ενεργή λίστα και τα τεκμήρια περιεχομένου. Τα αρχεία παραμένουν στο Unity project και δεν αντιγράφονται στο βιβλίο.",
@@ -324,158 +404,4 @@
     },
     {
       "project_path": "Assets/Scenes/Room_jerusalem.unity",
-      "sha256": "36f339803baa843d73dac1ca8199135db5bda9b98471cf2ba227be544cff0640",
-      "bytes": 4133998
-    },
-    {
-      "project_path": "Assets/Scenes/Room_christianity.unity",
-      "sha256": "f863763066f8db94015661f98b6b774accf4e0dc1a4775de283265c294da1e77",
-      "bytes": 1664271
-    },
-    {
-      "project_path": "Assets/Scenes/Room_world_religions.unity",
-      "sha256": "e4aec1bb894bdfa75a575fec61a7e8ce6fd7ad7e4dad5d451721adeb2b43b191",
-      "bytes": 1169894
-    },
-    {
-      "project_path": "Assets/Scenes/Room_chronology.unity",
-      "sha256": "1acdc27067224b1467003fa5369fdcea2eacf2fafeee4a27cd491f5b61280334",
-      "bytes": 1844895
-    },
-    {
-      "project_path": "Assets/Scenes/Room_ParableTheater.unity",
-      "sha256": "865e562f6520bd6e9981ba1c9f9c9f3294fd6087a89892d040e7e16ab1725630",
-      "bytes": 222657
-    },
-    {
-      "project_path": "Assets/Resources/Scenarios/manifest.json",
-      "sha256": "18da6a66ba2ff0503cb3f9d2879aeeb280bbc51c04683886240f67dc4cd08127",
-      "bytes": 2243
-    },
-    {
-      "project_path": "Assets/Resources/Scenarios/generic_socratic/case.json",
-      "sha256": "5fbeafaee4bde9c575488c2b231024be124046acecec3da2dcf8688cd164daf0",
-      "bytes": 13375
-    },
-    {
-      "project_path": "Assets/Resources/Scenarios/generic_socratic/static_dialogues.json",
-      "sha256": "2b8a021e52e5f71858af7bf3824c632c8539db5fb22434b6f57467b4019b00aa",
-      "bytes": 8678
-    },
-    {
-      "project_path": "Assets/QuizSystem/Scenarios/AgoraPaulLogosQuiz.json",
-      "sha256": "68ee3d839f5d5bf709d7dfa6dcae6b930c8b099a9dc2cf3168e5f78b363cf8a8",
-      "bytes": 40342
-    },
-    {
-      "project_path": "Assets/CollectionQuest/README_GR.md",
-      "sha256": "eb2504b6510cb9c3c5dae849509bb5eb0e2262bec692e8aa37db4abd2f677061",
-      "bytes": 11108
-    },
-    {
-      "project_path": "Assets/CollectionQuest/FallRestoration/README_GR.md",
-      "sha256": "fa1b6ddf5a8ca22b2165db46261b73dd9f90c2348687800b48d19b231b1d0cc2",
-      "bytes": 17680
-    },
-    {
-      "project_path": "Assets/ByzantiumInterpretations/README_GR.md",
-      "sha256": "e86e11ff802f7d599ca6d4ee61d6e187daef8188dfa99927efd4d0541c796b97",
-      "bytes": 10672
-    },
-    {
-      "project_path": "Assets/QuizSystem/Scenarios/byzantium_fall_restoration.json",
-      "sha256": "56b1a23dafd4f5cc2e16aa81c7eb051449540d030576e77f24da26875bfc81ca",
-      "bytes": 75326
-    },
-    {
-      "project_path": "Assets/QuizSystem/Scenarios/ByzantiumPaulCrossQuiz.json",
-      "sha256": "245b679ce2f33451dc95b3102fc255ac8945e4cbb46f6f5edd9a6b960aecf506",
-      "bytes": 43183
-    },
-    {
-      "project_path": "Assets/CovenantTree/README_GR.md",
-      "sha256": "096b8a7c29a49cfb8db363c26097227d12b24d984798fae968a3b46c65f982d8",
-      "bytes": 14235
-    },
-    {
-      "project_path": "Assets/CollectionQuest/Jerusalem/README_GR.md",
-      "sha256": "f355c2e8238047b9fda27868fd6c9e3db77d68bffda59153c3a5affb79c9a8f7",
-      "bytes": 5603
-    },
-    {
-      "project_path": "Assets/QuizSystem/Scenarios/JerusalemCollectionQuiz.json",
-      "sha256": "9d430993429b639b7590a664bb7a7fe54de718d732023459cc423c5ee7763160",
-      "bytes": 57686
-    },
-    {
-      "project_path": "Assets/QuizSystem/Scenarios/JerusalemPentecostQuiz.json",
-      "sha256": "032d195718b5ba6f26082749b5fbec8aa59cfbdf1024fe641033c64724ee5bec",
-      "bytes": 93735
-    },
-    {
-      "project_path": "Assets/ReligionStudyRooms/ChristianityTrinity/README_GR.md",
-      "sha256": "1494f860f3726597f33c64fbe725a2dd858fc0f26cc25fe582ca503ca8c0afd0",
-      "bytes": 15985
-    },
-    {
-      "project_path": "Assets/TeacherSupport/ChristianityRevelation/README_GR.md",
-      "sha256": "06bc99339e1b29751a1d009156289575929ba87e4e28ac35944e5e9944acee7e",
-      "bytes": 9050
-    },
-    {
-      "project_path": "Assets/ReligionStudyRooms/WorldReligionTopics/README_GR.md",
-      "sha256": "b83d42f817e0918662e49119fc5ce6d31bd820acf1b8979d17782138ca4f4f79",
-      "bytes": 9282
-    },
-    {
-      "project_path": "Assets/ReligionStudyRooms/Cosmology/README_GR.md",
-      "sha256": "828cedc22879b8f9c8ca4c5734f2c5a77591e64fa81091c192c559f5a09f8cab",
-      "bytes": 15757
-    },
-    {
-      "project_path": "Assets/ChronologyHall/README_GR.md",
-      "sha256": "38cc7f84111ea7e5d86dbfc7454a8098d2fd7649a3a85370c7e4d504f38f2872",
-      "bytes": 12227
-    },
-    {
-      "project_path": "Assets/ChronologyHall/Timeline/README_GR.md",
-      "sha256": "94c694a8b9a3f7acf71571a3672ad54152bd7f6d33157d1d4efc66e66a784080",
-      "bytes": 8359
-    },
-    {
-      "project_path": "Assets/ChronologyHall/Journey/README_GR.md",
-      "sha256": "f03403ea6551a694378e6a9dc6812b64519dc2c54a66c8ab68fd51d1a386b56e",
-      "bytes": 9672
-    },
-    {
-      "project_path": "Assets/ChronologyHall/TimeLibrary/README_GR.md",
-      "sha256": "d62f8996d4ad9cdf98196eef9521d608f531b84c467981ead804d9f034023175",
-      "bytes": 12355
-    },
-    {
-      "project_path": "Assets/ChronologyHall/Theater/GoodSamaritan/README_GR.md",
-      "sha256": "905c545fc4757daabbdba1dd856f5bcdd2c700cd7785c34a343d58aea518d35b",
-      "bytes": 5129
-    },
-    {
-      "project_path": "Assets/ChronologyHall/Theater/Sower/README_GR.md",
-      "sha256": "dad2710a5803e9da5217617298a54ba6942eb1456fe7e5ae428885456c8b687d",
-      "bytes": 3316
-    },
-    {
-      "project_path": "Assets/ChronologyHall/Theater/PaulTeachings/README_GR.md",
-      "sha256": "8faaedfd241ede0eeb31c39c2bdb3e8271f70ae0bdb803b3313b31af4c75b987",
-      "bytes": 10658
-    },
-    {
-      "project_path": "Assets/Scripts/Palace/RoomPortal.cs",
-      "sha256": "1c9d7abe596311d5dde75d32dc1ad32da5f2dd4a5ea13622cc90f67d815d7f24",
-      "bytes": 7227
-    },
-    {
-      "project_path": "Assets/Scripts/GameState/SceneLoader.cs",
-      "sha256": "10b1ebe172d932ffb073339b8073a457d9d6eaf611d477c2fb6907d1c7b565df",
-      "bytes": 4713
-    }
-  ]
-}
+      "sha256": "36f339803baa843d73dac1ca8199135db5bda9b98471
