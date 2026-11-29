@@ -1,8 +1,8 @@
 {
   "title": "MindPalaceVR - Σκηνές, σενάρια και τάξη",
-  "description": "Κατάλογος των 11 ενεργών σκηνών MindPalaceVR με πλήρεις ροές δραστηριοτήτων, προτάσεις προσαρμογής στην τάξη και πιλοτικό σενάριο 40–45 λεπτών. Περιλαμβάνει φύλλο ψηφοφορίας για τον Καλό Σαμαρείτη και ξεχωριστή ενότητα με φύλλα για τις δύο παραβολές που ετοιμάζονται στη Unity.",
+  "description": "Κατάλογος των 11 ενεργών σκηνών MindPalaceVR με πλήρεις ροές δραστηριοτήτων και προτάσεις προσαρμογής στην τάξη. Περιλαμβάνει οδηγούς τάξης για τον Σπορέα και τον εκ γενετής τυφλό, φύλλα ψηφοφορίας για τις παραβολές και ξεχωριστή ενότητα για σενάρια που ετοιμάζονται στη Unity.",
   "bookId": "MindPalaceVR",
-  "revision": 3,
+  "revision": 4,
   "sourceDigest": "ccf83622c99eac63e1ccc83efe1f8eb2f803c238697b68834eca80c98a0b930c",
   "coverImage": "",
   "coverCaption": "",
@@ -1499,6 +1499,18 @@
           "hotspots": []
         },
         {
+          "text": "Συνοδευτικοί οδηγοί τάξης",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Οι αυτοτελείς οδηγοί Control Room για τον Σπορέα και τον εκ γενετής τυφλό βρίσκονται στην ενότητα «Υποστήριξη στην τάξη». Από αυτή τη σελίδα μπορείς επίσης να τους ανοίξεις απευθείας.",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
           "text": "Ερώτημα τάξης για ψηφοφορία",
           "kind": "heading",
           "paragraphBoundary": true,
@@ -1571,7 +1583,19 @@
           "source": "Πηγές και αποτυπώματα: συνοδευτικό αρχείο sources/scene-inventory.json."
         }
       ],
-      "mediaRefs": []
+      "mediaRefs": [],
+      "extraMedia": [
+        {
+          "type": "website",
+          "url": "classroom-guides/sower-control-room.html",
+          "title": "Οδηγός τάξης · Παραβολή του Σπορέως"
+        },
+        {
+          "type": "website",
+          "url": "classroom-guides/man-born-blind-control-room.html",
+          "title": "Οδηγός τάξης · Ο εκ γενετής τυφλός"
+        }
+      ]
     },
     {
       "id": "classroom-plan",
@@ -2223,8 +2247,75 @@
       "mediaRefs": []
     },
     {
-      "id": "future-parable-overview",
+      "id": "classroom-scenario-guides",
       "number": 18,
+      "type": "content",
+      "title": "Οδηγοί τάξης για σενάρια Unity",
+      "displayTitle": "Οδηγοί τάξης για σενάρια Unity",
+      "sourceBook": "MindPalaceVR",
+      "sourceTitle": "Μάθημα 2",
+      "sourcePage": 6,
+      "lessonId": "classroom-support",
+      "lessonTitle": "Υποστήριξη στην τάξη - πρώτη δοκιμή",
+      "sourceUrl": "",
+      "content": [
+        {
+          "text": "Δύο αυτοτελή HTML έγγραφα οργανώνουν τον συντονισμό της τάξης και τη συζήτηση γύρω από συγκεκριμένες σκηνές. Άνοιξέ τα από τους συνδέσμους αυτής της σελίδας.",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Η Παραβολή του Σπορέως",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Οδηγός Control Room με έξι στάσεις: παρατήρηση VR, σύντομη πρόβλεψη, ψηφοφορία 1–4, αιτιολόγηση και πράξη στο VR. Οι αριθμοί δεν αντιστοιχούν σε σταθερές κατηγορίες απαντήσεων· το αρχείο είναι ανεξάρτητος οδηγός τάξης και δεν στέλνει εντολές στο Unity.",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "source": "Αρχείο: classroom-guides/sower-control-room.html"
+        },
+        {
+          "text": "Ο εκ γενετής τυφλός — Από την όραση στον φωτισμό",
+          "kind": "heading",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "text": "Οδηγός Control Room και ψηφοφορίας με τέσσερις επιλογές. Συνδέει τους πέντε σταθμούς της σκηνικής διαδρομής με την προοδευτική φώτιση των τεσσάρων λύχνων, πατερικούς άξονες και τελικό αναστοχασμό.",
+          "kind": "text",
+          "paragraphBoundary": true,
+          "hotspots": []
+        },
+        {
+          "source": "Αρχείο: classroom-guides/man-born-blind-control-room.html"
+        },
+        {
+          "source": "Η προσθήκη των οδηγών δεν αλλάζει τον κατάλογο των ενεργών σκηνών ούτε τεκμηριώνει νέα λειτουργία της Unity. Πρόκειται για υποστηρικτικό υλικό συντονισμού και συζήτησης στην τάξη."
+        }
+      ],
+      "mediaRefs": [],
+      "extraMedia": [
+        {
+          "type": "website",
+          "url": "classroom-guides/sower-control-room.html",
+          "title": "Άνοιγμα οδηγού · Ο Σπορέας"
+        },
+        {
+          "type": "website",
+          "url": "classroom-guides/man-born-blind-control-room.html",
+          "title": "Άνοιγμα οδηγού · Ο εκ γενετής τυφλός"
+        }
+      ]
+    },
+    {
+      "id": "future-parable-overview",
+      "number": 19,
       "type": "content",
       "title": "Σημείωση για την υλοποίηση",
       "displayTitle": "Σημείωση για την υλοποίηση",
@@ -2252,7 +2343,7 @@
     },
     {
       "id": "worksheet-rich-man-lazarus",
-      "number": 19,
+      "number": 20,
       "type": "content",
       "title": "Ο ΠΛΟΥΣΙΟΣ ΚΑΙ Ο ΛΑΖΑΡΟΣ – ΑΝΑΚΑΛΥΠΤΟΝΤΑΣ ΤΟ ΒΑΘΥΤΕΡΟ ΝΟΗΜΑ",
       "displayTitle": "Ο ΠΛΟΥΣΙΟΣ ΚΑΙ Ο ΛΑΖΑΡΟΣ – ΑΝΑΚΑΛΥΠΤΟΝΤΑΣ ΤΟ ΒΑΘΥΤΕΡΟ ΝΟΗΜΑ",
@@ -2526,7 +2617,7 @@
     },
     {
       "id": "worksheet-prodigal-son",
-      "number": 20,
+      "number": 21,
       "type": "content",
       "title": "Ο ΑΣΩΤΟΣ ΥΙΟΣ – ΑΝΑΚΑΛΥΠΤΟΝΤΑΣ ΤΟ ΒΑΘΥΤΕΡΟ ΝΟΗΜΑ",
       "displayTitle": "Ο ΑΣΩΤΟΣ ΥΙΟΣ – ΑΝΑΚΑΛΥΠΤΟΝΤΑΣ ΤΟ ΒΑΘΥΤΕΡΟ ΝΟΗΜΑ",
