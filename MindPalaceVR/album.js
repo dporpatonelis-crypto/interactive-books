@@ -250,4 +250,251 @@
     delete state.contextHeading;
   }
   function sourceLabel(page) {return `${page.sourceTitle||data.title} · ενότητα ${page.sourcePage??page.number}`;}
-  func
+  function createLeaf(page=null) {
+    const leaf=node('article','leaf');leaf.style.display='block';leaf.style.visibility='hidden';
+    if(page){leaf.dataset.sourceKey=(page.sourceBook||'')+'-'+(page.id||page.sourcePage||page.number);leaf.dataset.sectionId=page.id||'';if(page.layout)leaf.dataset.layout=page.layout;}
+    const body=node('div','leaf-body');leaf.append(body);
+    const footer=node('div','folio');footer.append(node('span','',page?`${page.sourceTitle||data.title} · σ. ${page.sourcePage??page.number}`:'ΨΗΦΙΑΚΟ ΒΙΒΛΙΟ'),node('span','',String(leaves.length+1)));
+    leaf.append(footer);$('book').append(leaf);leaves.push(leaf);return body;
+  }
+  function addUnit(unit,state,page) {
+    state.body.append(unit);
+    if(state.body.scrollHeight<=state.body.clientHeight+1)return;
+    unit.remove();const heading=unit.matches('p,blockquote')&&state.body.lastElementChild?.matches('h3')?state.body.lastElementChild:null;
+    if(heading)heading.remove();
+    state.body=createLeaf(page);
+    state.body.append(node('p','eyebrow',(page?sourceLabel(page):'Περιεχόμενα')+' · συνέχεια'));
+    if(state.contextHeading)state.body.append(node('h3','table-object',state.contextHeading+' · συνέχεια'));
+    if(heading)state.body.append(heading);
+    state.body.append(unit);
+    if(state.body.scrollHeight<=state.body.clientHeight+1)return;
+    if(unit.matches('p,blockquote')){
+      unit.remove();const words=unit.textContent.split(/\s+/);let cursor=0;
+      while(cursor<words.length){
+        let lo=1,hi=words.length-cursor,best=0;
+        while(lo<=hi){const count=Math.floor((lo+hi)/2);const trial=richParagraph({kind:unit.tagName==='BLOCKQUOTE'?'blockquote':'p',text:words.slice(cursor,cursor+count).join(' '),hotspots:paragraphHotspots.get(unit)||[]});state.body.append(trial);const fits=state.body.scrollHeight<=state.body.clientHeight+1;trial.remove();if(fits){best=count;lo=count+1;}else hi=count-1;}
+        if(!best)throw new Error('Το κείμενο δεν χωράει στη σελίδα.');
+        state.body.append(richParagraph({kind:unit.tagName==='BLOCKQUOTE'?'blockquote':'p',text:words.slice(cursor,cursor+best).join(' '),hotspots:paragraphHotspots.get(unit)||[]}));cursor+=best;
+        if(cursor<words.length){state.body=createLeaf(page);state.body.append(node('p','eyebrow',(page?sourceLabel(page):'Περιεχόμενα')+' · συνέχεια'));}
+      }
+    } else if(unit.matches('.media-actions')) {
+      const items=[...unit.children];
+      unit.remove();
+      let actions=node('div','media-actions');
+      state.body.append(actions);
+      for(const item of items){
+        actions.append(item);
+        if(state.body.scrollHeight<=state.body.clientHeight+1)continue;
+        item.remove();
+        if(!actions.children.length)actions.remove();
+        state.body=createLeaf(page);
+        state.body.append(node('p','eyebrow',(page?sourceLabel(page):'Περιεχόμενα')+' · συνέχεια'));
+        if(state.contextHeading)state.body.append(node('h3','table-object',state.contextHeading+' · συνέχεια'));
+        actions=node('div','media-actions');
+        actions.append(item);
+        state.body.append(actions);
+        if(state.body.scrollHeight>state.body.clientHeight+1)throw new Error('Ο σύνδεσμος δεν χωράει στη σελίδα: '+page.number);
+      }
+    } else throw new Error('Η σελίδα χρειάζεται περισσότερο χώρο: '+page.number);
+  }
+  function cover(forPrint=false) {
+    const box=node('div',forPrint?'print-cover':'');
+    box.append(node('p','eyebrow','ΚΕΙΜΕΝΑ · ΕΙΚΟΝΕΣ · ΣΥΝΔΕΣΕΙΣ'));
+    const h=node('h1','',data.title);box.append(h);
+    const coverImage=data.coverImage||images(data.pages.find(p=>images(p).length)||{})[0]?.src;
+    if(coverImage){const img=node('img',forPrint?'':'cover-image');img.src=coverImage;img.alt=data.coverCaption||data.title;box.append(img);}
+    box.append(node('p','cover-subtitle',data.description||'Εικόνες, κείμενα και συνδέσεις σε ένα ανοιχτό βιβλίο.'));
+    if(!forPrint){const end=node('div','cover-bottom');end.append(node('span','','ΜΑΘΗΜΑΤΑ'),node('span','',data.edition||'ΨΗΦΙΑΚΟ ΒΙΒΛΙΟ'));box.append(end);}return box;
+  }
+  function tocEntry(page,index,forPrint=false) {
+    const el=node(forPrint?'a':'button','toc-entry');
+    el.append(node('strong','',String(index+1).padStart(2,'0')));
+    const label=node('span');label.append(node('b','',page.displayTitle||page.title),node('small','',sourceLabel(page)));el.append(label);
+    if(forPrint){el.href='#'+sectionAnchor(page,index);const n=node('em');n.dataset.target='#'+sectionAnchor(page,index);el.append(n);}
+    else {el.type='button';el.append(node('em','',String(chapterStarts[index]+1)));el.addEventListener('click',()=>{show(chapterStarts[index]);history.replaceState(null,'','#'+sectionAnchor(page,index));$('toc-dialog').close();});}
+    return el;
+  }
+  async function waitImages(container) {
+    await Promise.all([...container.querySelectorAll('img')].map(img=>img.complete?Promise.resolve():new Promise(resolve=>{img.addEventListener('load',resolve,{once:true});img.addEventListener('error',resolve,{once:true});setTimeout(resolve,12000);}))); 
+  }
+  async function buildReader() {
+    leaves.length=0;chapterStarts.length=0;$('toc-list').replaceChildren();
+    $('book').replaceChildren();
+    const coverBody=createLeaf();coverBody.parentElement.classList.add('cover');coverBody.parentElement.querySelector('.folio').remove();coverBody.replaceWith(cover());
+    const tocState={body:createLeaf()};const tocBody=tocState.body;tocBody.append(node('p','eyebrow','ΜΑΘΗΜΑΤΑ & ΕΝΟΤΗΤΕΣ'),node('h2','','Περιεχόμενα'),node('p','toc-intro','Ένα μικρό ταξίδι από την εικόνα στο κείμενο και από τη σελίδα στο πρόσθετο υλικό.'));
+    const tocEntries=data.pages.map((p,i)=>tocEntry(p,i));
+    tocEntries.forEach((el,i)=>{const p=data.pages[i];if(p.lessonTitle&&(!i||p.lessonId!==data.pages[i-1].lessonId)){const group=node('div','toc-group-start');group.append(node('h3','toc-lesson',p.lessonTitle),el);addUnit(group,tocState,null);}else addUnit(el,tocState,null);});
+    for (let index=0;index<data.pages.length;index++) {
+      const page=data.pages[index];chapterStarts.push(leaves.length);
+      const state={body:createLeaf(page)};
+      for(const unit of [node('p','eyebrow',sourceLabel(page)),node('div','chapter-number',String(index+1).padStart(2,'0')),node('h2','',page.displayTitle||page.title)])addUnit(unit,state,page);
+      const blocks=textBlocks(page);let used=0;
+      if(page.layout==='portrait-narrative'&&images(page).length){
+        const portrait=portraitLayout(page,blocks);state.body.append(portrait.box);
+        if(state.body.scrollHeight<=state.body.clientHeight+1)used=portrait.count;
+        else {portrait.box.remove();addUnit(figure(page,0),state,page);}
+      }else if(images(page).length)addUnit(figure(page,0),state,page);
+      const actions=mediaActions(page);if(actions.children.length)addUnit(actions,state,page);
+      if(page.audioUrl && isNotebook(safeUrl(page.audioUrl)))addUnit(node('p','media-note','Η ηχογράφηση ανοίγει στο NotebookLM. Ενδέχεται να ζητηθεί σύνδεση στον λογαριασμό σου.'),state,page);
+      if(blocks.length){if(page.title!==page.displayTitle)addUnit(node('p','source-title',cleanText(page.title)),state,page);for(const b of blocks.slice(used)){if(b.kind==='table')addReaderTable(b.table,state,page);else addUnit(richParagraph(b),state,page);}}
+      const refs=references(page);if(refs)addUnit(refs,state,page);
+      const afterTextActions=mediaActions(page,false,'after_text');if(afterTextActions.children.length)addUnit(afterTextActions,state,page);
+      const glossary=notes(page);if(glossary)addUnit(glossary,state,page);
+      for(let i=1;i<images(page).length;i++){
+        state.body=createLeaf(page);state.body.append(node('p','eyebrow',sourceLabel(page)+' · εικόνες'),node('h3','',page.displayTitle||page.title));addUnit(figure(page,i),state,page);
+      }
+      const endBlocks=textBlocks(page,'section_end'),endActions=mediaActions(page,false,'section_end');
+      if(endBlocks.length||endActions.children.length){
+        state.body=createLeaf(page);state.body.append(node('p','eyebrow',sourceLabel(page)+' · επίλογος'));
+        for(const b of endBlocks)addUnit(richParagraph(b),state,page);
+        if(endActions.children.length)addUnit(endActions,state,page);
+      }
+    }
+    data.pages.forEach((p,i)=>{tocEntries[i].querySelector('em').textContent=chapterStarts[i]+1;if(p.lessonTitle&&(!i||p.lessonId!==data.pages[i-1].lessonId))$('toc-list').append(node('h3','toc-lesson',p.lessonTitle));$('toc-list').append(tocEntry(p,i));});
+    await waitImages($('book'));
+    leaves.forEach(el=>{el.style.display='';el.style.visibility='';});
+    resize();const initial=data.pages.findIndex((p,i)=>'#'+sectionAnchor(p,i)===location.hash);show(initial>=0?chapterStarts[initial]:0);document.body.dataset.ready='true';
+  }
+  function isSingle(){return innerWidth<1100;}
+  function spreadStart(index){return isSingle()||index===0?index:Math.floor((index-1)/2)*2+1;}
+  function show(index) {
+    current=Math.max(0,Math.min(index,leaves.length-1));current=spreadStart(current);
+    leaves.forEach(el=>el.classList.remove('shown','left','right'));
+    const solo=isSingle()||current===0;
+    $('book').classList.toggle('cover-only',solo);
+    leaves[current].classList.add('shown','left');
+    if(!solo && leaves[current+1])leaves[current+1].classList.add('shown','right');
+    const end=!solo&&leaves[current+1]?current+2:current+1;
+    $('progress').textContent=`${current+1}${end>current+1?'–'+end:''} / ${leaves.length}`;
+    $('progress-bar').style.width=(end/leaves.length*100)+'%';
+    $('previous').disabled=current===0;$('next').disabled=end>=leaves.length;
+    $('book').querySelectorAll('.leaf').forEach(el=>{el.inert=!el.classList.contains('shown');el.setAttribute('aria-hidden',String(!el.classList.contains('shown')));});
+  }
+  function resize() {
+    const single=isSingle();
+    const pageWidth=single?Math.min(520,innerWidth-26):520;
+    const scale=single?1:Math.min(1,(innerWidth-100)/1040);
+    document.documentElement.style.setProperty('--page-width',pageWidth+'px');
+    document.documentElement.style.setProperty('--scale',String(scale));
+    $('book').classList.toggle('cover-only',single||current===0);
+    if(leaves.length)show(current);
+  }
+  function turn(direction) {
+    if(turning||mediaDialog.open||$('toc-dialog').open)return;
+    const step=isSingle()?1:2;
+    const target=direction>0?(current===0?1:current+step):(current<=1?0:current-step);
+    if(target<0||target>=leaves.length||target===current)return;
+    if(reducedMotion.matches){show(target);return;}
+    turning=true;
+    const active=leaves[direction>0&&!isSingle()&&current!==0?Math.min(current+1,leaves.length-1):current];
+    const clone=active.cloneNode(true);clone.classList.add('turn-sheet');clone.classList.remove('right','left');clone.inert=true;clone.setAttribute('aria-hidden','true');
+    if(direction<0)clone.classList.add('backward');
+    show(target);$('book').append(clone);setTimeout(()=>{clone.remove();turning=false;},680);
+  }
+  $('previous').addEventListener('click',()=>turn(-1));$('next').addEventListener('click',()=>turn(1));
+  $('contents').addEventListener('click',()=>$('toc-dialog').showModal());
+  document.addEventListener('keydown',e=>{if(printMode||e.target.closest('input,textarea,select')||mediaDialog.open||$('toc-dialog').open)return;if(e.key==='ArrowRight'){e.preventDefault();turn(1);}if(e.key==='ArrowLeft'){e.preventDefault();turn(-1);}});
+  $('reader').addEventListener('pointerdown',e=>{if(e.target.closest('a,button,img')||e.pointerType==='mouse')return;swipeStart={x:e.clientX,y:e.clientY};});
+  $('reader').addEventListener('pointerup',e=>{if(!swipeStart)return;const dx=e.clientX-swipeStart.x,dy=e.clientY-swipeStart.y;swipeStart=null;if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5)turn(dx<0?1:-1);});
+  $('reader').addEventListener('pointercancel',()=>swipeStart=null);
+  window.addEventListener('resize',()=>{
+    if(printMode||!data)return;
+    clearTimeout(resizeTimer);
+    resizeTimer=setTimeout(async()=>{
+      const key=leaves[current]?.dataset.sourceKey, oldIndex=current;
+      resize();await buildReader();
+      show(key?Math.max(0,leaves.findIndex(el=>el.dataset.sourceKey===key)):Math.min(oldIndex,1));
+    },180);
+  });
+  async function buildPrint() {
+    document.body.classList.add('print-mode');$('book').remove();$('contents').hidden=true;
+    $('pdf-link').replaceWith(Object.assign(node('button','','Αποθήκευση ως PDF'),{id:'save-pdf',type:'button',disabled:true}));
+    const help=node('p','reading-hint','Επίλεξε «Αποθήκευση ως PDF», A4 οριζόντιο, χωρίς κεφαλίδες/υποσέλιδα του browser και με γραφικά φόντου.');help.style.display='block';document.querySelector('main').prepend(help);
+    const source=node('div');source.append(cover(true));
+    const toc=node('section','print-toc');toc.append(node('p','eyebrow','ΜΑΘΗΜΑΤΑ & ΕΝΟΤΗΤΕΣ'),node('h2','','Περιεχόμενα'));data.pages.forEach((p,i)=>{if(p.lessonTitle&&(!i||p.lessonId!==data.pages[i-1].lessonId)){const group=node('div','toc-group-start');group.append(node('h3','toc-lesson',p.lessonTitle),tocEntry(p,i,true));toc.append(group);}else toc.append(tocEntry(p,i,true));});source.append(toc);
+    data.pages.forEach((page,index)=>{
+      const section=node('section','print-section');section.id=sectionAnchor(page,index);
+      if(page.layout)section.dataset.layout=page.layout;
+      section.append(node('p','eyebrow',sourceLabel(page)),node('h2','',page.displayTitle||page.title));
+      const blocks=textBlocks(page);let used=0;
+      if(page.layout==='portrait-narrative'&&images(page).length){const portrait=portraitLayout(page,blocks,true);section.append(portrait.box);used=portrait.count;}
+      else if(images(page).length)section.append(figure(page,0,true));
+      const actions=mediaActions(page,true);
+      if(!images(page).length&&actions.children.length)section.append(actions);
+      if((page.content||[]).length&&page.title!==page.displayTitle)section.append(node('p','source-title',cleanText(page.title)));
+      const printBlocks=blocks.slice(used);
+      for(let i=0;i<printBlocks.length;){
+        const b=printBlocks[i];
+        if(b.kind==='h3'&&b.text==='Ερώτημα τάξης για ψηφοφορία'){
+          const poll=node('div','print-poll');
+          poll.append(node('p','poll-context','Σκηνή: '+(page.displayTitle||page.title)));
+          while(i<printBlocks.length)poll.append(richParagraph(printBlocks[i++],true));
+          section.append(poll);
+        }else section.append(richParagraph(printBlocks[i++],true));
+      }
+      const refs=references(page);if(refs)section.append(refs);
+      const afterTextActions=mediaActions(page,true,'after_text');if(afterTextActions.children.length)section.append(afterTextActions);
+      if(images(page).length&&actions.children.length)section.append(actions);
+      if(page.audioUrl && isNotebook(safeUrl(page.audioUrl)))section.append(node('p','source-note','Η ηχογράφηση ανοίγει στο NotebookLM. Ενδέχεται να απαιτείται σύνδεση.'));
+      if(images(page).length>1){const gallery=node('div','print-gallery');for(let i=1;i<images(page).length;i++)gallery.append(figure(page,i,true));section.append(gallery);}
+      const glossary=notes(page);if(glossary)section.append(glossary);
+      const endBlocks=textBlocks(page,'section_end'),endActions=mediaActions(page,true,'section_end');
+      if(endBlocks.length||endActions.children.length){
+        const epilogue=node('div','section-epilogue');
+        for(const b of endBlocks)epilogue.append(richParagraph(b,true));
+        if(endActions.children.length)epilogue.append(endActions);section.append(epilogue);
+      }
+      source.append(section);
+    });
+    const stage=node('div');stage.style.position='absolute';stage.style.left='-10000px';stage.style.width='261mm';stage.append(source);document.body.append(stage);
+    await waitImages(source);await waitForFonts();
+    await new Promise((resolve,reject)=>{const script=node('script');script.src='https://dporpatonelis-crypto.github.io/interactive-books/Digital_Lessons/assets/paged.polyfill.js';script.onload=resolve;script.onerror=()=>reject(new Error('Δεν φορτώθηκε η σελιδοποίηση PDF.'));document.head.append(script);});
+    const target=node('div','print-container');document.querySelector('main').append(target);
+    // A detached fragment avoids copying live document ancestors into split pages.
+    // Only pagination rules go through Paged.js; screen controls stay outside its styles.
+    const printStyles='print.css'+(data.revision?'?edition='+encodeURIComponent(data.revision):'');
+    await new Paged.Previewer().preview(source.innerHTML,[printStyles],target);stage.remove();
+    $('save-pdf').disabled=false;$('save-pdf').addEventListener('click',()=>window.print());document.body.dataset.ready='true';
+  }
+  async function load() {
+    const bookId=new URLSearchParams(location.search).get('book');
+    if(bookId){
+      $('download-demo').hidden=true;
+      const config=await fetch('../books.json').then(r=>{if(!r.ok)throw new Error('Δεν φορτώθηκε η βιβλιοθήκη.');return r.json();});
+      const book=config.books.find(b=>b.id===bookId);if(!book)throw new Error('Το βιβλίο δεν βρέθηκε.');
+      const raw=await fetch('../'+encodeURIComponent(bookId)+'/data.json').then(r=>{if(!r.ok)throw new Error('Δεν φορτώθηκε το βιβλίο.');return r.json();});
+      data={title:book.title,pages:(raw.pages||[]).filter(p=>p.number!==undefined).map(p=>({...p,sourceBook:bookId,sourceTitle:book.title,sourcePage:p.number}))};
+      $('pdf-link').href='?book='+encodeURIComponent(bookId)+'&view=print';
+    }else{
+      const response=await fetch('data.json',{cache:'no-cache'});if(!response.ok)throw new Error('Δεν φορτώθηκε το δείγμα.');data=await response.json();
+      if(data.bookId){
+        const masterResponse=await fetch('book.json',{cache:'no-cache'});
+        if(!masterResponse.ok)throw new Error('Δεν φορτώθηκε το πρωτότυπο του βιβλίου.');
+        const master=await masterResponse.json();
+        if(master.revision!==data.revision)throw new Error('Το βιβλίο ενημερώνεται. Δοκίμασε ξανά σε λίγο.');
+        const sections=new Map(master.lessons.flatMap(l=>l.sections).map(s=>[s.id,s]));
+        const portraitTitles=new Map(master.lessons.flatMap(l=>l.sections.filter(s=>s.layout==='portrait-narrative').map(s=>[s.id,l.short_title||l.title])));
+        for(const page of data.pages){
+          const section=sections.get(page.id);if(!section)continue;
+          section.blocks.forEach((block,i)=>{if(block.placement&&page.content[i])page.content[i].placement=block.placement;});
+          page.mediaPlacement=Object.fromEntries((section.media||[]).filter(m=>m.placement).map(m=>[m.url,{placement:m.placement,title:m.title}]));
+          if(section.layout)page.layout=section.layout;
+          if(section.portrait_intro_count!==undefined)page.portraitIntroCount=section.portrait_intro_count;
+          if(section.references)page.references=section.references;
+          if(portraitTitles.has(page.id))page.sourceTitle=portraitTitles.get(page.id);
+        }
+      }
+    }
+    if(!data.pages?.length)throw new Error('Δεν υπάρχουν σελίδες.');
+    await waitForFonts();
+    document.title=data.title;$('pdf-link').href='?view=print';
+    const download=new URL(data.pdfUrl||'book.pdf',location.href);if(data.revision)download.searchParams.set('edition',String(data.revision));$('download-demo').querySelector('a').href=download.href;
+    // Load local images before measuring the reader, so image heights cannot change pagination.
+    await Promise.all(data.pages.flatMap(p=>images(p)).map(asset=>new Promise(resolve=>{const img=new Image();img.onload=img.onerror=resolve;img.src=asset.src;setTimeout(resolve,12000);}))); 
+    if(printMode)await buildPrint();else {resize();await buildReader();}
+  }
+  // Kept public for a reusable viewer and normalization regression checks.
+  window.Album={youtube,imageUrl,safeUrl,textBlocks,mediaList,get data(){return data;},get leaves(){return leaves;},show};
+  load().catch(error=>{document.querySelector('main').replaceChildren(node('p','error-message',error.message));console.error(error);document.body.dataset.error=error.message;});
+})();
+
